@@ -1,25 +1,13 @@
 {
-  "generatedAt": "2026-11-30T18:04:25Z",
-  "weekStart": "2026-11-23T18:04:25Z",
+  "generatedAt": "2026-12-07T18:11:39Z",
+  "weekStart": "2026-11-30T18:11:39Z",
   "organization": "DevelopersCoffee",
   "updatedRepos": [
     {
       "name": "airo",
       "url": "https://github.com/DevelopersCoffee/airo",
       "description": "Airo - open-source super app: AI chat, personal finance, TV & music, games, reading. Local-first, Flutter. Includes Airo TV for Android TV.",
-      "pushedAt": "2026-11-30T11:22:58Z"
-    },
-    {
-      "name": "amiro",
-      "url": "https://github.com/DevelopersCoffee/amiro",
-      "description": "Amiro \u2014 your digital identity, made wearable. Local-first Flutter app: 3D avatar identity, NFC/QR sharing.",
-      "pushedAt": "2026-11-30T04:53:03Z"
-    },
-    {
-      "name": "rulekit",
-      "url": "https://github.com/DevelopersCoffee/rulekit",
-      "description": "Business-agnostic on-device rules engine (Rule / Condition / Action / Trigger). Host apps supply domain plugins.",
-      "pushedAt": "2026-11-24T20:03:40Z"
+      "pushedAt": "2026-12-07T06:47:58Z"
     }
   ],
   "newReleases": []
